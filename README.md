@@ -25,6 +25,7 @@ This awesome list is curated by [SubmitAITools.org](https://submitaitools.org/) 
 - [Lexica](https://lexica.art/): Prompt search engine for Stable Diffusion.
 - [PromptHero](https://prompthero.com/): Prompt templates for Midjourney, DALL·E, and SD.
 - [Krea.ai](https://www.krea.ai/): AI prompt and image generation playground.
+- [Kling AI Agent Skills](https://github.com/klingai-tech/skills): Official visual prompt engineering, camera-motion, and multi-shot storyboard skills for Kling AI image & video generation (`npx skills add klingai-tech/skills`).
 
 ---
 
